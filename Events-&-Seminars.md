@@ -1,0 +1,1 @@
+[DHRH 2022-23 Seminar Planning](https://docs.google.com/document/d/1JktX9DDSNmMmxaeAUc4RzGaPGVetMPjbj3GRHd3oXIc/edit#)
